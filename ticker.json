@@ -1,0 +1,159 @@
+{
+ "generatedAt": "2026-12-12T14:42:44.447Z",
+ "source": "Yahoo Finance, delayed",
+ "items": [
+  {
+   "label": "S&P 500",
+   "yahoo": "^GSPC",
+   "price": 7066.17,
+   "prevClose": 7046.57,
+   "change": 0.28,
+   "currency": "USD",
+   "marketTime": 1797025192000
+  },
+  {
+   "label": "NASDAQ",
+   "yahoo": "^IXIC",
+   "price": 23587.96,
+   "prevClose": 23334.3,
+   "change": 1.09,
+   "currency": "USD",
+   "marketTime": 1797027359000
+  },
+  {
+   "label": "DOW",
+   "yahoo": "^DJI",
+   "price": 48993.88,
+   "prevClose": 49148.6,
+   "change": -0.31,
+   "currency": "USD",
+   "marketTime": 1797025200000
+  },
+  {
+   "label": "AAPL",
+   "yahoo": "AAPL",
+   "price": 338.65,
+   "prevClose": 341.43,
+   "change": -0.81,
+   "currency": "USD",
+   "marketTime": 1797022801000
+  },
+  {
+   "label": "MSFT",
+   "yahoo": "MSFT",
+   "price": 439.91,
+   "prevClose": 441.6,
+   "change": -0.38,
+   "currency": "USD",
+   "marketTime": 1797022801000
+  },
+  {
+   "label": "NVDA",
+   "yahoo": "NVDA",
+   "price": 127.53,
+   "prevClose": 125.57,
+   "change": 1.56,
+   "currency": "USD",
+   "marketTime": 1797022800000
+  },
+  {
+   "label": "GOOGL",
+   "yahoo": "GOOGL",
+   "price": 268.85,
+   "prevClose": 271.98,
+   "change": -1.15,
+   "currency": "USD",
+   "marketTime": 1797022800000
+  },
+  {
+   "label": "META",
+   "yahoo": "META",
+   "price": 687.34,
+   "prevClose": 649.34,
+   "change": 5.85,
+   "currency": "USD",
+   "marketTime": 1797022801000
+  },
+  {
+   "label": "AMZN",
+   "yahoo": "AMZN",
+   "price": 252.39,
+   "prevClose": 249.89,
+   "change": 1,
+   "currency": "USD",
+   "marketTime": 1797022801000
+  },
+  {
+   "label": "TSLA",
+   "yahoo": "TSLA",
+   "price": 349.17,
+   "prevClose": 347.87,
+   "change": 0.37,
+   "currency": "USD",
+   "marketTime": 1797022801000
+  },
+  {
+   "label": "ARAMCO",
+   "yahoo": "2222.SR",
+   "price": 26.88,
+   "prevClose": 26.74,
+   "change": 0.52,
+   "currency": "SAR",
+   "marketTime": 1796905180000
+  },
+  {
+   "label": "SABIC",
+   "yahoo": "2010.SR",
+   "price": 49.72,
+   "prevClose": 49.3,
+   "change": 0.85,
+   "currency": "SAR",
+   "marketTime": 1796905182000
+  },
+  {
+   "label": "QNB",
+   "yahoo": "QNBK.QA",
+   "price": 19.35,
+   "prevClose": 19.49,
+   "change": -0.72,
+   "currency": "QAR",
+   "marketTime": 1796897631000
+  },
+  {
+   "label": "GOLD",
+   "yahoo": "GC=F",
+   "price": 3743.7,
+   "prevClose": 3745.8,
+   "change": -0.06,
+   "currency": "USD",
+   "marketTime": 1797026395000
+  },
+  {
+   "label": "WTI",
+   "yahoo": "CL=F",
+   "price": 77.2,
+   "prevClose": 81.91,
+   "change": -5.75,
+   "currency": "USD",
+   "marketTime": 1797026398000
+  },
+  {
+   "label": "BTC",
+   "yahoo": "BTC-USD",
+   "price": 48106.82,
+   "prevClose": 46934.47,
+   "change": 2.5,
+   "currency": "USD",
+   "marketTime": 1797086560000
+  },
+  {
+   "label": "ETH",
+   "yahoo": "ETH-USD",
+   "price": 1473.07,
+   "prevClose": 1448.7328,
+   "change": 1.68,
+   "currency": "USD",
+   "marketTime": 1797086557000
+  }
+ ]
+}
